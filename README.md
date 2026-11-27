@@ -1,7 +1,5 @@
 - 👋 Hi, I’m @tippanamadhusudan
-- 👀 I’m interested in FrontEnd Development
-- 🌱 I’m currently learning Angular, Vue
-- 💞️ I’m looking to collaborate on ...
+- 👀 I’m a senior Frontend developer with experience in Angular, Vue.
 - 📫 You can reach me by tippanamadhusudan@gmail.com
 
 <!---
